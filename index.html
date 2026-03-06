@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fotogram</title>
+<link rel="stylesheet" href="./style.css"> 
+<script defer src="./script.js"></script> 
+
+
+</head>
+
+<body>
+
+
+
+
+<header>
+<img src="./logos/Fotrogram Logo ai.svg" alt="Logo">
+<h1>Fotogram</h1>
+</header>
+
+
+
+<main>
+<section>
+<h2>experiences of the last years</h2> 
+<div id="main-container" class="gallery"></div>
+</section>
+</main>
+
+
+
+<footer>
+<img src="./logos/Logo.png" alt="Developer Logo" class="developer">
+<p>&copy; 2023 Developer Akademie GmbH</p>
+</footer>
+
+
+<div id="overlay" class="overlay" tabindex="-1">
+  <div class="overlay-content"> 
+    <div class="overlay-header">
+      <h2 id="overlay-name"></h2>
+      <button class="close-button" onclick="closeOverlay()">&times;</button> 
+    </div>
+    <img id="overlay-image" alt=""> 
+    <div class="overlay-navigation"> 
+      <button onclick="showPreviousImage()">&larr;</button> 
+      <button onclick="showNextImage()">&rarr;</button>  
+    </div>
+    <p id="overlay-counter"></p>   
+  </div>
+
+  
+
+
+</body>
+</html>

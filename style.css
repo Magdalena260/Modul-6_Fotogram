@@ -1,0 +1,184 @@
+:root {
+  --primary-color: #80c3a2;
+  --background-color: #06171E;
+  --overlay-bg: rgba(0,0,0,0.9);
+}
+
+
+/*html  und body Grundsachen*/
+html, body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: var(--background-color);
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/*header und footer Hintergrund*/
+header, footer {
+  background: black;
+  padding: 20px 40px;
+}
+/*header Elemente setzen*/
+header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+/*header Bild*/
+header img {
+  height: 50px;
+}
+/*header Überschrift der Seite*/
+header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+/*Text setzen in die Mitte*/
+main {
+  flex: 1;
+  text-align: center;
+}
+
+/*meine Bilder Setzung*/
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  padding: 40px;
+}
+
+
+/*meine Bilder Größer mit Curser und runden Ecken*/
+.gallery img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 3px solid transparent;
+}
+
+/*Bilder hover lightblue, wenn man drüber geht*/
+.gallery img:hover {
+  border: 2px solid lightblue;
+}
+
+/*Text im Footer in der Mitte*/
+footer {
+  text-align: center;
+}
+
+/*Größe von Bild in Footer*/
+footer .developer {
+  height: 20px;
+}
+
+/* Overlay Gundstruktur*/
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--overlay-bg);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Overlay Hintergrund*/
+.overlay-content {
+  background: black;
+  border: 3px solid var(--primary-color);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 600px;
+  max-width: 95%;
+}
+
+
+/* Overlay oben Setzung Überschrift und h2 Platz zwischen x zum Schließen*/
+.overlay-header {
+  width: 566px;
+  height: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+
+/* Overlay Überschrift*/
+.overlay-header h2 {
+  font-size: 20px;
+  margin: 0;
+}
+
+
+/* Close Button x*/
+.close-button {
+  font-size: 30px;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+
+/* Bild in dem Overlay*/
+.overlay-content img {
+  width: 560px;
+  height: 375px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+/* Bereich unten im Overlay mit buttons Verteilung*/
+.overlay-navigation {
+  width: 318px;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* Bereich unten im Overlay die Buttons genau angelegt mit dem Rosa drunter*/
+.overlay-navigation button {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  font-size: 24px;
+  background: rosybrown;
+  border: 2px solid white;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+    /* Overlay wird kleiner */
+  .overlay-content {
+    width: 90%;
+  }
+  /* Overlay Header Größe */
+  .overlay-header {
+    width: 100%;
+  }
+  /* Overlay Bild bleibt in Rahmen bei der Größe 650px; */
+  .overlay-content img {
+    width: 100%;
+    height: auto;
+  }
+    /* Overlay Navigation soll bei 650px; 100% bleiben */
+  .overlay-navigation {
+    width: 100%;
+  }
+}
